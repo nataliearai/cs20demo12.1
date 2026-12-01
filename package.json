@@ -5,7 +5,7 @@
   "main": "hello1.js",
   "scripts": {
     "start": "node hello1.js"
-  }
+  },
   "repository": {
   "type": "git",
   "url": ""
